@@ -1,0 +1,6 @@
+{
+  "name": "Giải Mã Phòng Thí Nghiệm Bí Ẩn – Khám Phá Từ Trường",
+  "description": "Website giáo dục tương tác kết hợp trò chơi giải mã, câu hỏi trắc nghiệm và mô phỏng 2D giúp học sinh phổ thông khám phá kiến thức về từ trường, nam châm, kim la bàn và đường sức từ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
